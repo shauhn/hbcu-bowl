@@ -1,0 +1,4 @@
+/* the markup acts as if it sat straight in <body> */
+.game {
+  display: contents;
+}
